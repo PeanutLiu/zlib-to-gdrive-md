@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# OCR 缓存与临时电子书输出
+*.ocr_cache.jsonl
+downloads/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
